@@ -38,8 +38,8 @@ export default function Support() {
       window.location.href = mailtoLink;
       
       toast({
-        title: "Message Prepared",
-        description: "Your email client will open to send the message.",
+        title: "Successful",
+        description: "We have received your message. We will connect with you shortly.",
       });
 
       setFormData({ fullName: "", email: "", phone: "", message: "" });
